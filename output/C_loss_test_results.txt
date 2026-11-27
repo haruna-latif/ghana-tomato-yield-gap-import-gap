@@ -1,0 +1,33 @@
+Loss rates with 95% Wilson intervals:
+     crop harvested_kg loss_kg loss_pct ci_lo ci_hi
+1  Tomato        34010 3107.00     9.14  8.83  9.45
+2    Okra         9516  281.00     2.95  2.63  3.31
+3 Cabbage         1205   19.15     1.59  1.02  2.46
+
+Chi-square test of independence (kg as units):
+
+	Pearson's Chi-squared test
+
+data:  tab
+X-squared = 468.13, df = 2, p-value < 2.2e-16
+
+Expected counts:
+        loss_kg retained_kg
+Tomato   2590.4     31419.6
+Okra      724.8      8791.2
+Cabbage    91.8      1113.2
+Cramer's V = 0.102 
+Critical value, chi-square, df = 2, alpha = 0.05: 5.991 
+
+Pairwise z-tests:
+         comparison diff_pct_points      z         p    p_holm
+1    Tomato vs Okra           6.183 19.899 4.162e-88 1.249e-87
+2 Tomato vs Cabbage           7.546  9.051 1.412e-19 2.823e-19
+3   Okra vs Cabbage           1.364  2.704 6.860e-03 6.860e-03
+
+Tomato loss against benchmarks:
+  benchmark observed      z p
+1       0.2  0.09136 -50.09 0
+2       0.3  0.09136 -83.97 0
+
+Overall loss, three crops pooled: 7.62 %
