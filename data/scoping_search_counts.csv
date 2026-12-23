@@ -1,0 +1,21 @@
+stage,item,n
+Identification,Consensus (4 searches x 50 records),200
+Identification,Wiley Scholar Gateway (2 queries x 20 passages),40
+Identification,PubMed (2 searches; duplicates between searches removed),40
+Identification,Web search for institutional reports,8
+Identification,Targeted web search for peer-reviewed tomato economics articles,2
+Identification,Official documents found by reference chasing,6
+Identification,Hand search of the authors' reference collection (not retrieved by the searches),26
+Identification,Total records identified,322
+Screening,Duplicates removed,35
+Screening,Records screened (title and abstract),287
+Screening,Excluded: published before 2020,50
+Screening,Excluded: not about Ghana,98
+Screening,Excluded: not about vegetables,27
+Screening,Excluded: PubMed records on agronomy or food safety or genomics,39
+Screening,Records sought for full assessment,73
+Eligibility,Reports not retrieved,0
+Eligibility,Reports assessed,73
+Eligibility,Excluded after assessment: database records,15
+Eligibility,Excluded after assessment: web and official records,12
+Included,Sources included in the synthesis,46

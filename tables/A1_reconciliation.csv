@@ -1,0 +1,10 @@
+"Item","Tonnes"
+"Reported production (NewsGhana 2026)",510000
+"Reported demand",805000
+"Raw shortfall (demand - production)",295000
+"Post-harvest loss at 30% of production",153000
+"Reported total deficit",448000
+"FAOSTAT production, 2024",379631
+"Net supply after 30% loss (FAOSTAT)",265741
+"Recomputed deficit with FAOSTAT production (demand 805,000 t)",539259
+"Recomputed deficit with FAOSTAT production (demand 640,000 t)",374259

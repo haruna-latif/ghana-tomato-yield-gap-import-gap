@@ -1,0 +1,30 @@
+Loss rates by crop:
+        crop harvested_kg loss_kg loss_pct
+1     Tomato        34010 3107.00     9.14
+2       Okra         9516  281.00     2.95
+3    Cabbage         1205   19.15     1.59
+4     Pepper         9515  520.09     5.47
+5 Garden egg         5694  209.00     3.67
+
+Cramer's V (kg) = 0.106 ; Cramer's V (tonnes) = 0.106 
+Chi-square in kg = 671.13 ; in tonnes = 0.67 (depends on the unit, so not used for inference)
+
+Pairwise differences (percentage points):
+              comparison diff_pct_points
+1         Tomato vs Okra            6.18
+2      Tomato vs Cabbage            7.55
+3       Tomato vs Pepper            3.67
+4   Tomato vs Garden egg            5.47
+5        Okra vs Cabbage            1.36
+6         Okra vs Pepper           -2.51
+7     Okra vs Garden egg           -0.72
+8      Cabbage vs Pepper           -3.88
+9  Cabbage vs Garden egg           -2.08
+10  Pepper vs Garden egg            1.80
+
+Tomato loss against benchmarks:
+  benchmark_pct observed_pct gap_pct_points ratio
+1            20         9.14          10.86  2.19
+2            30         9.14          20.86  3.28
+
+Overall loss, five crops pooled: 6.9 %

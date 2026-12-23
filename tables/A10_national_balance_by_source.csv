@@ -1,0 +1,5 @@
+"Basis","Production_t","Net_supply_t","Demand_t","Deficit_t","Self_sufficiency_pct"
+"Press-reported (NewsGhana 2026), 30% loss",510000,357000,805000,448000,44.3
+"FAOSTAT 2024, 20% loss, demand 805,000 t",379631,303705,805000,501295,37.7
+"FAOSTAT 2024, 30% loss, demand 805,000 t",379631,265741,805000,539259,33
+"MoFA plan 2024 provisional (net production, own demand)",684192,504592,1310721,806129,38.5

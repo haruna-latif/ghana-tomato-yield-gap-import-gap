@@ -1,0 +1,113 @@
+Break year minimising SSE: 2009 
+
+Segmented model:
+
+Call:
+lm(formula = gh_yield ~ t + D + tb, data = d)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.64415 -0.12608 -0.05239  0.18406  0.63340 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  3.79324    0.20712  18.314 5.76e-14 ***
+t            0.28506    0.04102   6.950 9.54e-07 ***
+D            0.89418    0.24291   3.681  0.00148 ** 
+tb          -0.23199    0.04347  -5.336 3.19e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.2658 on 20 degrees of freedom
+Multiple R-squared:  0.9657,	Adjusted R-squared:  0.9605 
+F-statistic: 187.4 on 3 and 20 DF,  p-value: 8.317e-15
+
+Linear (no break) R2: 0.802  Segmented R2: 0.966 
+
+F-test, break terms (D, tb) jointly zero:
+Analysis of Variance Table
+
+Model 1: gh_yield ~ t
+Model 2: gh_yield ~ t + D + tb
+  Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+1     22 8.1439                                  
+2     20 1.4131  2    6.7308 47.631 2.474e-08 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Durbin-Watson, segmented model:
+
+	Durbin-Watson test
+
+data:  m_seg
+DW = 2.7088, p-value = 0.8813
+alternative hypothesis: true autocorrelation is greater than 0
+
+DW linear model:
+
+	Durbin-Watson test
+
+data:  m_lin
+DW = 0.62145, p-value = 9.139e-06
+alternative hypothesis: true autocorrelation is greater than 0
+
+
+Max F over 2005-2019: 47.63 at 2009 
+Monte Carlo critical values ( 10000 draws) 90/95/99%: 5.49 6.71 9.66  Monte Carlo p-value: 0 
+
+Pre-break slope (t/ha per year):
+             Estimate Std. Error t value Pr(>|t|)
+(Intercept) -566.3187   127.4857 -4.4422   0.0044
+year           0.2851     0.0636  4.4820   0.0042
+
+Post-break slope (t/ha per year):
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) -99.3532    18.3410 -5.4170    1e-04
+year          0.0531     0.0091  5.8342    0e+00
+
+Slope 2014-2024:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) -11.1951    14.2852 -0.7837   0.4534
+year          0.0094     0.0071  1.3325   0.2154
+95% CI for the 2014-2024 slope: -0.0066 0.0254 
+
+Slope 2017-2024 (excludes repeated 2014-2016 values):
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) -12.8847    28.2747 -0.4557   0.6646
+year          0.0103     0.0140  0.7335   0.4909
+           Segment  n       slope          se            p         r2
+year...1 2001-2008  8 0.285055965 0.063599730 4.183315e-03 0.77001451
+year...2 2009-2024 16 0.053064276 0.009095430 4.336842e-05 0.70856117
+year...3 2014-2024 11 0.009428172 0.007075368 2.154361e-01 0.16478340
+year...4 2017-2024  8 0.010264249 0.013993916 4.909202e-01 0.08228703
+                           ME   MAE  RMSE   MAPE
+Linear trend 2001-2013 -1.722 1.722 1.960 21.929
+Naive (2013 value)      0.460 0.460 0.466  5.864
+
+Trend-model year reaching Burkina Faso level (17.1 t/ha): 2043.7 
+
+Gap on year, 2001-2024:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) 299.5729    30.4992  9.8223        0
+year         -0.1438     0.0152 -9.4890        0
+
+Gap on year, post-break:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) 111.8408    19.3916  5.7675    0e+00
+year         -0.0508     0.0096 -5.2804    1e-04
+
+Gap 2001: 12.22  gap 2024: 9.23 
+       country       P0       P1        A0       A1      y0      y1      dlnP
+1 Burkina Faso  52744.6 317853.3  3184.695 18589.87 16.5619 17.0982 1.7961286
+2        Ghana 196990.6 379630.7 45319.580 48261.61  4.3467  7.8661 0.6560428
+        dlnA       dlny share_yield share_area
+1 1.76426030 0.03186826  0.01774275 0.98225725
+2 0.06289734 0.59314549  0.90412617 0.09587383
+
+Decomposition with 3-year averages:
+       country      P_P0     P_P1      A_P0     A_P1      y_P0     y_P1
+1 Burkina Faso  61152.91 313210.1  3685.664 18293.54 16.589534 17.12167
+2        Ghana 200688.15 380095.8 45991.846 48247.20  4.449233  7.87810
+      dlnP       dlnA       dlny share_yield share_area
+1 1.633497 1.60209719 0.03139954  0.01922229 0.98077771
+2 0.638671 0.04787367 0.59079734  0.92504174 0.07495826

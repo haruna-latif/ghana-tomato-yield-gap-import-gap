@@ -1,0 +1,13 @@
+"region","system","loss","revenue","profit","BCR","season_return","NPV","breakeven_price","breakeven_yield"
+"Ahafo Berma","Rainfed",0.09,27300,14000,2.053,1.053,11103.567,146.154,5.846
+"Greater Accra","Rainfed",0.09,34125,19725,2.37,1.37,16104.458,189.89,4.22
+"Upper East","Irrigated dry season",0.09,119437.5,105037.5,8.294,7.294,92365.603,189.89,1.206
+"Volta","Irrigated off-season",0.09,175175,155350,8.836,7.836,136764.552,237.662,1.245
+"Ahafo Berma","Rainfed",0.2,24000,10700,1.805,0.805,8153.685,166.25,6.65
+"Greater Accra","Rainfed",0.2,30000,15600,2.083,1.083,12417.106,216,4.8
+"Upper East","Irrigated dry season",0.2,105000,90600,7.292,6.292,79459.871,216,1.371
+"Volta","Irrigated off-season",0.2,154000,134175,7.768,6.768,117836.144,270.341,1.416
+"Ahafo Berma","Rainfed",0.3,21000,7700,1.579,0.579,5471.974,190,7.6
+"Greater Accra","Rainfed",0.3,26250,11850,1.823,0.823,9064.968,246.857,5.486
+"Upper East","Irrigated dry season",0.3,91875,77475,6.38,5.38,67727.387,246.857,1.567
+"Volta","Irrigated off-season",0.3,134750,114925,6.797,5.797,100628.501,308.961,1.618
