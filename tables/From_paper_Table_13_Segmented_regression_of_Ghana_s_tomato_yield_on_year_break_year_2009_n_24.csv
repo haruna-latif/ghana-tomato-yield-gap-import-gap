@@ -1,0 +1,5 @@
+﻿Term,Estimate,Std. error,t value,p value
+Intercept,3.793,0.207,18.31,< 0.001
+"Year (t), pre-break slope β1",0.285,0.041,6.95,< 0.001
+Level shift at break β2,0.894,0.243,3.68,0.001
+"Slope change β3, It(t − tb)",−0.232,0.043,−5.34,< 0.001

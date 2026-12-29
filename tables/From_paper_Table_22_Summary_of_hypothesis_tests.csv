@@ -1,0 +1,3 @@
+﻿Hypothesis,Test,Statistic,p value,Decision
+H01 (Objective 2),"Slope t-test, yield on year, 2014 to 2024",Slope = 0.009; t = 1.33,0.215,Not rejected
+H02 (Objective 3),"Slope-change t-test, segmented model",β3 = −0.232; t = −5.34,< 0.001,Rejected

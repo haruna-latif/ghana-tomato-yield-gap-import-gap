@@ -1,0 +1,1 @@
+Source: Authors’ calculation in R from Equations 14 to 16, using inputs from Clausen et al. (2024). NPV uses an annual rate of 40% and a 4-month season.

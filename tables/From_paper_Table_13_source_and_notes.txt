@@ -1,0 +1,1 @@
+Source: Authors’ analysis in R using FAOSTAT data (FAO, 2025). Residual standard error 0.266 on 20 degrees of freedom; R² = 0.966; Durbin-Watson = 2.71.

@@ -1,0 +1,1 @@
+Source: Authors’ analysis in R using FAOSTAT data (FAO, 2025).
