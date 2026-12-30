@@ -42,3 +42,6 @@ source("run_all.R")
 - A production season of 4 months (authors' assumption, tested at 3 and 6 months) and an annual interest rate of 40% (quoted in Clausen et al., 2024) for the net present value.
 - Harvested area is implied by production divided by yield.
 - The break-year Monte Carlo uses `set.seed(2026)` and 10,000 draws, so it reproduces exactly.
+- Files in tables/ and figures/ whose names start with From_paper_ are the tables and figures moved out of the article text; the article refers to them as the repository tables folder and figures folder.
+
+The hold-out forecast test and Cramér's V were removed from the article to shorten it; their results are kept in tables/ and figures/
