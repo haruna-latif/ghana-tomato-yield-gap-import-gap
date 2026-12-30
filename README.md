@@ -44,4 +44,4 @@ source("run_all.R")
 - The break-year Monte Carlo uses `set.seed(2026)` and 10,000 draws, so it reproduces exactly.
 - Files in tables/ and figures/ whose names start with From_paper_ are the tables and figures moved out of the article text; the article refers to them as the repository tables folder and figures folder.
 
-The hold-out forecast test and Cramér's V were removed from the article to shorten it; their results are kept in tables/ and figures/
+The hold-out forecast test was removed from the article to shorten it; its results are kept in tables/ and figures/.
